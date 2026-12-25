@@ -1,0 +1,61 @@
+setting,date,condition,Requests,Problem behavior
+Classroom,2026-03-02,Baseline,0,8
+Classroom,2026-03-04,Baseline,3,6
+Classroom,2026-03-06,Baseline,2,11
+Classroom,2026-03-09,Baseline,1,11
+Classroom,2026-03-11,Baseline,3,9
+Classroom,2026-03-13,Baseline,2,10
+Classroom,2026-03-16,Communication training,11,6
+Classroom,2026-03-18,Communication training,10,3
+Classroom,2026-03-20,Communication training,13,2
+Classroom,2026-03-23,Communication training,10,2
+Classroom,2026-03-25,Communication training,13,0
+Classroom,2026-03-27,Communication training,9,0
+Classroom,2026-03-30,Communication training,11,0
+Classroom,2026-04-01,Communication training,13,0
+Classroom,2026-04-03,Communication training,13,0
+Classroom,2026-04-06,Communication training,10,1
+Classroom,2026-04-08,Communication training,13,1
+Classroom,2026-04-10,Communication training,12,0
+Classroom,2026-04-13,Communication training,11,0
+Classroom,2026-04-15,Communication training,11,0
+Playground,2026-03-02,Baseline,3,9
+Playground,2026-03-04,Baseline,3,10
+Playground,2026-03-06,Baseline,5,9
+Playground,2026-03-09,Baseline,3,8
+Playground,2026-03-11,Baseline,4,10
+Playground,2026-03-13,Baseline,4,10
+Playground,2026-03-16,Baseline,7,5
+Playground,2026-03-18,Baseline,4,9
+Playground,2026-03-20,Baseline,6,9
+Playground,2026-03-23,Baseline,6,10
+Playground,2026-03-25,Communication training,13,5
+Playground,2026-03-27,Communication training,17,4
+Playground,2026-03-30,Communication training,12,2
+Playground,2026-04-01,Communication training,12,1
+Playground,2026-04-03,Communication training,8,0
+Playground,2026-04-06,Communication training,14,0
+Playground,2026-04-08,Communication training,13,1
+Playground,2026-04-10,Communication training,14,1
+Playground,2026-04-13,Communication training,10,0
+Playground,2026-04-15,Communication training,12,1
+Home,2026-03-02,Baseline,3,5
+Home,2026-03-04,Baseline,3,7
+Home,2026-03-06,Baseline,3,7
+Home,2026-03-09,Baseline,2,11
+Home,2026-03-11,Baseline,2,9
+Home,2026-03-13,Baseline,3,9
+Home,2026-03-16,Baseline,2,11
+Home,2026-03-18,Baseline,3,9
+Home,2026-03-20,Baseline,5,7
+Home,2026-03-23,Baseline,3,9
+Home,2026-03-25,Baseline,2,10
+Home,2026-03-27,Baseline,2,10
+Home,2026-03-30,Baseline,0,7
+Home,2026-04-01,Baseline,3,8
+Home,2026-04-03,Communication training,9,4
+Home,2026-04-06,Communication training,13,4
+Home,2026-04-08,Communication training,13,1
+Home,2026-04-10,Communication training,11,0
+Home,2026-04-13,Communication training,12,2
+Home,2026-04-15,Communication training,10,2
